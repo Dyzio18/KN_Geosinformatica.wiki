@@ -55,8 +55,11 @@ Jest to prosta strona dlatego struktura nie jest b. skomplikowana, jednakże dla
 Tutaj piszemy style które zostaną przekompilowane do jednego pliku `css/style.css`
 
 `base` - główne/bazowe elementy strony takie jak typografia, funkcje pomocnicze, 
+
 `vendor` - pliki zewnętrzne np. gdy sciągniesz slider, modal z jakiegos frameworka to dodaj go tutaj
+
 `components` - Wszystke elementy strony które można wyodrębnić, np. buttons, article, cards...
+
 `layout` - Podobnie jak components jedna z tą roznicą że elementy te są głóœną czescią składową dla wielu podstron np, footer, header, navbar...
 
 ### Obrazy
